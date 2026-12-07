@@ -1,0 +1,20 @@
+{
+  "name": "requests_load_balancer",
+  "package": "requests-load-balancer",
+  "version": "1.0.0",
+  "title": "مكتبة requests_load_balancer — مكتبة requests_load_balancer للغة APL للغة APL",
+  "description": "مكتبة requests_load_balancer للغة APL. كلمات عربية للغة APL تلف حزمة requests_load_balancer.",
+  "entry": "requests_load_balancer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "requests-load-balancer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "requests_load_balancer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-requests_load_balancer"
+}
